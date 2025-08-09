@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Islamic History</title>
+  <style>
+    /* Background fixed with overlay */
+    #bg-fixed {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: url('https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0') center/cover no-repeat;
+      z-index: -2;
+      filter: brightness(0.35);
+    }
+    #bg-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.65);
+      z-index: -1;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #c7deb8;
+      background: transparent;
+      padding: 60px 15px;
+      min-height: 100vh;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      text-align: left;
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    h2 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: #ffd933;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .history-block {
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 25px 30px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 12px rgba(255, 217, 51, 0.2);
+      color: #e6f0d4;
+      font-weight: 600;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: default;
+      user-select: none;
+    }
+    .history-block:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(255, 217, 51, 0.5);
+      background: rgba(255, 217, 51, 0.12);
+    }
+    .history-block h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-size: 1.4rem;
+      color: #ffd933;
+    }
+    .history-block p {
+      margin: 0;
+      font-size: 1.1rem;
+      color: #d9e5c3;
+      line-height: 1.6;
+      font-weight: 500;
+    }
+
+    .btn-wrapper {
+      text-align: center;
+      margin: 40px 0 0;
+      animation: fadeInUp 1.4s ease forwards;
+    }
+    .btn {
+      background: linear-gradient(to right, #ffd933, #ffb347);
+      color: #3a2a00;
+      padding: 14px 38px;
+      font-size: 17px;
+      font-weight: 700;
+      border: none;
+      border-radius: 10px;
+      text-decoration: none;
+      box-shadow: 0 6px 20px rgba(255, 204, 51, 0.5);
+      transition: all 0.3s ease;
+      display: inline-block;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: linear-gradient(to right, #ffb347, #ffd933);
+      box-shadow: 0 10px 30px rgba(255, 204, 51, 0.9);
+      transform: translateY(-4px) scale(1.05);
+      color: #2c1d00;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 480px) {
+      h2 {
+        font-size: 2rem;
+      }
+      .history-block h3 {
+        font-size: 1.2rem;
+      }
+      .history-block p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="bg-fixed"></div>
+  <div id="bg-overlay"></div>
+
+  <section>
+    <h2>Comprehensive Islamic History</h2>
+
+    <div class="history-block">
+      <h3>1. Birth of Islam (610 CE)</h3>
+      <p>Islam began in Mecca when the Prophet Muhammad ﷺ received the first revelation from Allah through Angel Jibreel. The Meccan period (610–622 CE) was marked by persecution and secret propagation of Islam.</p>
+    </div>
+
+    <div class="history-block">
+      <h3>2. Hijrah to Madinah (622 CE)</h3>
+      <p>The migration (Hijrah) to Madinah marks the beginning of the Islamic calendar. In Madinah, the Muslim community formed a city-state with the Prophet ﷺ as the spiritual and political leader.</p>
+    </div>
+
+    <div class="history-block">
+      <h3>3. Battles of Islam</h3>
+      <p>Important battles such as Badr (624 CE), Uhud (625 CE), and Khandaq (627 CE) tested the strength and faith of early Muslims. Despite hardships, Islam continued to grow and strengthen its foundations.</p>
+    </div>
+
+    <div class="history-block">
+      <h3>4. Treaty of Hudaybiyyah & Conquest of Makkah</h3>
+      <p>The Treaty (628 CE) symbolized peace efforts and allowed more tribes to embrace Islam. In 630 CE, the Prophet ﷺ returned to Makkah with a large force and entered peacefully, forgiving his enemies and cleansing the Kaaba of idols.</p>
+    </div>
+
+    <div class="history-block">
+      <h3>5. Khulafa-e-Rashideen (632–661 CE)</h3>
+      <p>After the Prophet's passing, the rightly guided caliphs — Abu Bakr, Umar, Uthman, and Ali رضي الله عنهم — expanded the Islamic empire while upholding justice, consultation (shura), and the teachings of the Quran and Sunnah.</p>
+    </div>
+
+    <div class="history-block">
+      <h3>6. Umayyad & Abbasid Dynasties</h3>
+      <p>The Umayyads (661–750 CE) and Abbasids (750–1258 CE) oversaw a vast Islamic world from Spain to India. Baghdad thrived as a global hub of scholarship, medicine, astronomy, and intellectual exchange during the Golden Age of Islam.</p>
+    </div>
+
+    <div class="history-block">
+      <h3>7. Muslim Spain (Al-Andalus)</h3>
+      <p>Muslims ruled parts of Spain for over 800 years. Cities like Córdoba and Granada became shining examples of coexistence, advanced architecture, libraries, and centers of knowledge during this era.</p>
+    </div>
+
+    <div class="history-block">
+      <h3>8. The Crusades & Salahuddin Ayyubi</h3>
+      <p>During the Crusades, Salahuddin Ayyubi (Saladin) emerged as a symbol of Islamic resistance. He recaptured Jerusalem in 1187 CE and was respected for his justice, mercy, and noble character — even by his opponents.</p>
+    </div>
+
+    <div class="history-block">
+      <h3>9. Ottoman Empire (1299–1924)</h3>
+      <p>The Ottomans united much of the Muslim world, preserved Islamic traditions, and contributed to science, education, and architecture. Istanbul became a leading cultural and spiritual center.</p>
+    </div>
+
+    <div class="history-block">
+      <h3>10. Colonialism & Modern Revival</h3>
+      <p>During the 19th–20th centuries, Muslim lands faced colonization. However, revivalist movements emerged that emphasized Islamic identity, independence, education, and return to foundational Islamic principles in a modern world.</p>
+    </div>
+
+    <div class="history-block">
+      <h3>Importance of Studying Islamic History</h3>
+      <p>Learning Islamic history helps us appreciate the resilience, values, and legacy of the Ummah. It strengthens our identity, guides our actions, and connects us to the wisdom of past generations.</p>
+    </div>
+
+    <div class="btn-wrapper">
+      <a href="index.html" class="btn">← Back to Home</a>
+    </div>
+  </section>
+
+</body>
+</html>

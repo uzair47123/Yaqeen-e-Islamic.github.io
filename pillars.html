@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Five Pillars of Islam</title>
+  <style>
+    /* Background fixed with overlay */
+    #bg-fixed {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: url('https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0') center/cover no-repeat;
+      z-index: -2;
+    }
+    #bg-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.65);
+      z-index: -1;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #c7deb8;
+      background: transparent;
+      padding: 60px 15px;
+      min-height: 100vh;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: #ffd933;
+      margin-bottom: 10px;
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    p.description {
+      font-size: 1.2rem;
+      margin-bottom: 40px;
+      color: #c7deb8;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      animation: fadeInUp 1.2s ease forwards;
+    }
+
+    /* Grid for pillars */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      animation: fadeInUp 1.4s ease forwards;
+    }
+
+    .pillar-card {
+      background: rgba(255,255,255,0.12);
+      border-radius: 12px;
+      padding: 25px 20px;
+      box-shadow: 0 4px 12px rgba(255, 217, 51, 0.2);
+      color: #e6f0d4;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: default;
+      user-select: none;
+      text-align: left;
+      font-weight: 500;
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(255, 217, 51, 0.5);
+      background: rgba(255, 217, 51, 0.12);
+    }
+
+    .pillar-title {
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #ffdd57;
+    }
+
+    .pillar-urdu {
+      font-size: 1.2rem;
+      font-family: 'Noto Nastaliq Urdu', serif;
+      direction: rtl;
+      color: #e1e8c9;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    .pillar-description {
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 12px;
+      color: #d1e0b3;
+    }
+
+    .pillar-extra {
+      font-size: 0.9rem;
+      line-height: 1.5;
+      font-style: italic;
+      color: #bcd196;
+      margin-top: 10px;
+    }
+
+    /* Buttons below */
+    .read-more-wrapper {
+      margin-top: 40px;
+      text-align: center;
+      animation: fadeInUp 1.6s ease forwards;
+    }
+
+    .read-more-btn {
+      background: linear-gradient(to right, #ffd933, #ffb347);
+      color: #3a2a00;
+      padding: 14px 38px;
+      font-size: 17px;
+      font-weight: 700;
+      border: none;
+      border-radius: 10px;
+      text-decoration: none;
+      box-shadow: 0 6px 20px rgba(255, 204, 51, 0.5);
+      transition: all 0.3s ease;
+      display: inline-block;
+      margin: 0 12px;
+      cursor: pointer;
+    }
+
+    .read-more-btn:hover {
+      background: linear-gradient(to right, #ffb347, #ffd933);
+      box-shadow: 0 10px 30px rgba(255, 204, 51, 0.9);
+      transform: translateY(-4px) scale(1.05);
+      color: #2c1d00;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 480px) {
+      h2 {
+        font-size: 2.2rem;
+      }
+      .pillar-title {
+        font-size: 1.4rem;
+      }
+      .pillar-urdu {
+        font-size: 1rem;
+      }
+      .pillar-description {
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background layers -->
+  <div id="bg-fixed"></div>
+  <div id="bg-overlay"></div>
+
+  <section>
+    <h2>Five Pillars of Islam</h2>
+    <p class="description">
+      The Five Pillars are the foundation of Muslim life and faith, guiding every believer in worship, morality, and community.
+      Below is detailed information about each pillar with Urdu translations and additional explanations.
+    </p>
+
+    <div class="pillars-grid">
+
+      <div class="pillar-card">
+        <div class="pillar-title">🕋 Shahadah</div>
+        <div class="pillar-urdu"><strong>شہادت</strong></div>
+        <div class="pillar-description">
+          Declaration of faith — sincerely believing and testifying that there is no god but Allah, and Muhammad ﷺ is His messenger.
+        </div>
+        <div class="pillar-urdu">
+          اللہ کے سوا کوئی معبود نہیں، محمد ﷺ اللہ کے رسول ہیں — اس پر ایمان لانا اور گواہی دینا۔
+        </div>
+        <div class="pillar-extra">
+          The Shahadah is the entry point into Islam and the most fundamental belief every Muslim holds.
+        </div>
+      </div>
+
+      <div class="pillar-card">
+        <div class="pillar-title">🕌 Salah</div>
+        <div class="pillar-urdu"><strong>نماز</strong></div>
+        <div class="pillar-description">
+          Performing the five daily prayers (Fajr, Dhuhr, Asr, Maghrib, Isha) punctually with devotion and humility.
+        </div>
+        <div class="pillar-urdu">
+          پانچ وقت کی نمازوں کو مقررہ وقت پر خلوص اور عاجزی کے ساتھ ادا کرنا۔
+        </div>
+        <div class="pillar-extra">
+          Salah strengthens the bond between a Muslim and Allah, serving as a constant reminder of faith and discipline.
+        </div>
+      </div>
+
+      <div class="pillar-card">
+        <div class="pillar-title">💰 Zakat</div>
+        <div class="pillar-urdu"><strong>زکوٰۃ</strong></div>
+        <div class="pillar-description">
+          Obligatory charity — giving a fixed portion (usually 2.5%) of one's accumulated wealth annually to those in need.
+        </div>
+        <div class="pillar-urdu">
+          اپنی جمع شدہ دولت کا مقررہ حصہ (عام طور پر 2.5 فیصد) سالانہ مستحقین کو دینا۔
+        </div>
+        <div class="pillar-extra">
+          Zakat purifies wealth, helps reduce inequality, and promotes social welfare in the community.
+        </div>
+      </div>
+
+      <div class="pillar-card">
+        <div class="pillar-title">🌙 Sawm</div>
+        <div class="pillar-urdu"><strong>روزہ</strong></div>
+        <div class="pillar-description">
+          Fasting during the holy month of Ramadan — abstaining from food, drink, and other physical needs from dawn till sunset.
+        </div>
+        <div class="pillar-urdu">
+          رمضان کے مہینے میں فجر سے غروب آفتاب تک کھانے، پینے اور دیگر جسمانی خواہشات سے پرہیز کرنا۔
+        </div>
+        <div class="pillar-extra">
+          Sawm cultivates self-restraint, empathy for the less fortunate, and spiritual growth.
+        </div>
+      </div>
+
+      <div class="pillar-card">
+        <div class="pillar-title">🕋 Hajj</div>
+        <div class="pillar-urdu"><strong>حج</strong></div>
+        <div class="pillar-description">
+          Pilgrimage to Makkah — performing the sacred rites once in a lifetime for those physically and financially able.
+        </div>
+        <div class="pillar-urdu">
+          خانہ کعبہ کا حج زندگی میں ایک بار، مالی اور جسمانی استطاعت رکھنے والوں کے لئے فرض۔
+        </div>
+        <div class="pillar-extra">
+          Hajj symbolizes unity, equality, and submission before Allah on a global scale.
+        </div>
+      </div>
+
+    </div>
+
+    <div class="read-more-wrapper">
+      <a href="https://www.islamic-relief.org.uk/resources/knowledge-base/five-pillars-of-islam/" class="read-more-btn" target="_blank" rel="noopener noreferrer">Read More</a>
+      <a href="index.html" class="read-more-btn">Back To Home</a>
+    </div>
+
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>About Islam</title>
+<style>
+  /* Background image and overlay */
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    position: relative;
+    min-height: 100vh;
+
+    /* Background Image */
+    background: url('https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?auto=format&fit=crop&w=1400&q=80') no-repeat center center fixed;
+    background-size: cover;
+    animation: fadeIn 1s ease-in-out;
+  }
+  /* Overlay to darken background for better text readability */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: -1;
+  }
+
+  @keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: gold;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    z-index: 10;
+    position: relative;
+  }
+  p.page-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    color: #ccc;
+    font-size: 1.1rem;
+    position: relative;
+    z-index: 10;
+  }
+  .about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 0 20px 50px;
+    max-width: 1400px;
+    margin: auto;
+    position: relative;
+    z-index: 10;
+  }
+  .about-card {
+    background: rgba(255, 215, 0, 0.05);
+    border: 1px solid rgba(255,215,0,0.2);
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(6px);
+  }
+  .about-card:hover {
+    background: rgba(255, 215, 0, 0.15);
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(255,215,0,0.4);
+  }
+  .about-card h3 {
+    color: gold;
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+  }
+  .about-card p {
+    color: #ddd;
+    font-size: 0.95rem;
+    margin: 5px 0;
+  }
+  .btn {
+    display: inline-block;
+    margin: 30px auto;
+    padding: 12px 25px;
+    background: gold;
+    color: #111;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+    position: relative;
+    z-index: 10;
+  }
+  .btn:hover {
+    background: #ffcc00;
+  }
+  .back-home {
+    background: transparent;
+    border: 1px solid gold;
+    color: gold;
+  }
+  .back-home:hover {
+    background: gold;
+    color: #111;
+  }
+</style>
+</head>
+<body>
+
+<h1>About Islam | اسلام کے بارے میں</h1>
+<p class="page-intro">
+  Islam is a complete way of life, offering guidance in every aspect.  
+  اسلام ایک مکمل ضابطہ حیات ہے جو زندگی کے ہر پہلو میں رہنمائی فراہم کرتا ہے۔
+</p>
+
+<div class="about-grid">
+  <div class="about-card"><h3>☪️ Tawheed | توحید</h3><p><strong>EN:</strong> Belief in the Oneness of Allah.</p><p><strong>اردو:</strong> اللہ کی وحدانیت پر ایمان۔</p></div>
+  <div class="about-card"><h3>📖 The Quran | قرآن</h3><p><strong>EN:</strong> Final divine revelation.</p><p><strong>اردو:</strong> آخری الہامی کتاب۔</p></div>
+  <div class="about-card"><h3>🕌 Salah | نماز</h3><p><strong>EN:</strong> Five daily prayers.</p><p><strong>اردو:</strong> دن کی پانچ نمازیں۔</p></div>
+  <div class="about-card"><h3>💰 Zakat | زکوٰۃ</h3><p><strong>EN:</strong> Obligatory charity.</p><p><strong>اردو:</strong> لازمی صدقہ۔</p></div>
+  <div class="about-card"><h3>🌙 Sawm | روزہ</h3><p><strong>EN:</strong> Fasting in Ramadan.</p><p><strong>اردو:</strong> رمضان کے روزے۔</p></div>
+  <div class="about-card"><h3>🕋 Hajj | حج</h3><p><strong>EN:</strong> Pilgrimage to Makkah.</p><p><strong>اردو:</strong> مکہ کا سفر۔</p></div>
+  <div class="about-card"><h3>🤝 Brotherhood | بھائی چارہ</h3><p><strong>EN:</strong> Unity among Muslims.</p><p><strong>اردو:</strong> مسلمانوں کا اتحاد۔</p></div>
+  <div class="about-card"><h3>📜 Sunnah | سنت</h3><p><strong>EN:</strong> Teachings of the Prophet ﷺ.</p><p><strong>اردو:</strong> نبی ﷺ کی سنت۔</p></div>
+  <div class="about-card"><h3>📚 Knowledge | علم</h3><p><strong>EN:</strong> Seeking knowledge is a duty.</p><p><strong>اردو:</strong> علم حاصل کرنا فرض۔</p></div>
+  <div class="about-card"><h3>⚖️ Justice | عدل</h3><p><strong>EN:</strong> Fairness in all matters.</p><p><strong>اردو:</strong> ہر معاملے میں انصاف۔</p></div>
+  <div class="about-card"><h3>💬 Prophethood | نبوت</h3><p><strong>EN:</strong> Belief in all prophets.</p><p><strong>اردو:</strong> تمام انبیاء پر ایمان۔</p></div>
+  <div class="about-card"><h3>📅 Islamic Calendar | اسلامی کیلنڈر</h3><p><strong>EN:</strong> Lunar-based calendar.</p><p><strong>اردو:</strong> قمری کیلنڈر۔</p></div>
+  <div class="about-card"><h3>🌱 Charity | صدقہ</h3><p><strong>EN:</strong> Voluntary giving.</p><p><strong>اردو:</strong> رضاکارانہ مدد۔</p></div>
+  <div class="about-card"><h3>🌏 Ummah | امت</h3><p><strong>EN:</strong> Global Muslim community.</p><p><strong>اردو:</strong> مسلم امت۔</p></div>
+  <div class="about-card"><h3>🧕 Modesty | حیا</h3><p><strong>EN:</strong> Dress and behavior with dignity.</p><p><strong>اردو:</strong> پردہ اور شائستگی۔</p></div>
+  <div class="about-card"><h3>🎓 Education | تعلیم</h3><p><strong>EN:</strong> Learning is essential.</p><p><strong>اردو:</strong> تعلیم ضروری ہے۔</p></div>
+  <div class="about-card"><h3>🌸 Morality | اخلاق</h3><p><strong>EN:</strong> Kindness and honesty.</p><p><strong>اردو:</strong> نرمی اور دیانت۔</p></div>
+  <div class="about-card"><h3>📿 Dhikr | ذکر</h3><p><strong>EN:</strong> Remembrance of Allah.</p><p><strong>اردو:</strong> اللہ کا ذکر۔</p></div>
+  <div class="about-card"><h3>💡 Wisdom | حکمت</h3><p><strong>EN:</strong> Acting with understanding.</p><p><strong>اردو:</strong> فہم کے ساتھ عمل۔</p></div>
+  <div class="about-card"><h3>✈️ Hijrah | ہجرت</h3><p><strong>EN:</strong> Migration for faith.</p><p><strong>اردو:</strong> دین کے لیے ہجرت۔</p></div>
+  <div class="about-card"><h3>🕌 Masjid | مسجد</h3><p><strong>EN:</strong> Center of worship.</p><p><strong>اردو:</strong> عبادت کی جگہ۔</p></div>
+  <div class="about-card"><h3>📘 Hadith | حدیث</h3><p><strong>EN:</strong> Sayings of the Prophet ﷺ.</p><p><strong>اردو:</strong> نبی ﷺ کی احادیث۔</p></div>
+  <div class="about-card"><h3>🕌 Khilafah | خلافت</h3><p><strong>EN:</strong> Leadership in Islam.</p><p><strong>اردو:</strong> اسلامی قیادت۔</p></div>
+  <div class="about-card"><h3>⚔️ Jihad | جہاد</h3><p><strong>EN:</strong> Striving for the cause of Allah.</p><p><strong>اردو:</strong> اللہ کی راہ میں کوشش۔</p></div>
+  <div class="about-card"><h3>🏡 Family | خاندان</h3><p><strong>EN:</strong> Foundation of society.</p><p><strong>اردو:</strong> معاشرے کی بنیاد۔</p></div>
+  <div class="about-card"><h3>🌍 Dawah | دعوت</h3><p><strong>EN:</strong> Inviting others to Islam.</p><p><strong>اردو:</strong> اسلام کی دعوت دینا۔</p></div>
+  <div class="about-card"><h3>🔭 Science | سائنس</h3><p><strong>EN:</strong> Encouraged in Islam.</p><p><strong>اردو:</strong> اسلام میں سائنس کی ترغیب۔</p></div>
+  <div class="about-card"><h3>🌿 Nature | فطرت</h3><p><strong>EN:</strong> Protecting the environment.</p><p><strong>اردو:</strong> ماحول کا تحفظ۔</p></div>
+</div>
+
+<div style="text-align:center;">
+  <a href="https://en.wikipedia.org/wiki/Islam" target="_blank" class="btn">Learn More | مزید پڑھیں</a>
+  <a href="index.html" class="btn back-home">← Back to Home</a>
+</div>
+
+</body>
+</html>

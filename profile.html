@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Profile — Islamic Portal</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="brand">MyPortal</a>
+      <div class="nav-right"><a href="index.html" class="btn-link">Home</a></div>
+    </nav>
+  </header>
+
+  <main class="center-page">
+    <div class="card form-card">
+      <h2>Profile settings</h2>
+      <form id="profile-form" class="form">
+        <div class="field"><input id="pf-name" placeholder="Full name"></div>
+        <div class="field"><input id="pf-email" disabled></div>
+        <div class="field file-row">
+          <label class="file-label">Change avatar</label>
+          <input id="pf-avatar" type="file" accept="image/*">
+        </div>
+        <div class="actions">
+          <button id="save-profile" type="button" class="btn primary">Save</button>
+          <button id="delete-account" type="button" class="btn danger">Delete account</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>

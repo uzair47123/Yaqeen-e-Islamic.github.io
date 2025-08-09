@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Islamic Knowledge Portal</title>
+  <link rel="stylesheet" href="index.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yaqeen-e-Islam</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #1a1a1a;
+    }
+
+    .navbar {
+      background: black;
+      color: yellow;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 20px;
+      flex-wrap: wrap;
+      box-shadow: 0 0 20px yellow;
+      position: relative;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      text-shadow: 0 0 10px yellow;
+    }
+
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .menu-toggle div {
+      width: 25px;
+      height: 3px;
+      background: yellow;
+      margin: 4px 0;
+      transition: 0.4s;
+    }
+
+    ul.nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+
+    ul.nav-links li a {
+      color: yellow;
+      text-decoration: none;
+      font-weight: bold;
+      text-shadow: 0 0 5px yellow;
+      transition: 0.3s;
+    }
+
+    ul.nav-links li a:hover {
+      color: white;
+      text-shadow: 0 0 10px white;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .buttons button {
+      background: transparent;
+      border: 2px solid yellow;
+      color: yellow;
+      padding: 6px 15px;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      text-shadow: 0 0 5px yellow;
+    }
+
+    .buttons button:hover {
+      background: yellow;
+      color: black;
+      box-shadow: 0 0 10px yellow;
+    }
+
+    .profile-btn {
+      background-color: goldenrod;
+      border: 2px solid yellow;
+      color: black;
+      font-weight: bold;
+      text-shadow: none;
+    }
+
+    .profile-btn:hover {
+      background: yellow;
+      color: black;
+      box-shadow: 0 0 10px yellow;
+    }
+
+    /* ------------------------------
+       Responsive Design
+    ------------------------------ */
+
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: flex;
+      }
+
+      .nav-links,
+      .buttons {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: black;
+        padding: 10px 0;
+      }
+
+      .nav-links.show,
+      .buttons.show {
+        display: flex;
+      }
+
+      .nav-links li {
+        text-align: center;
+        padding: 10px 0;
+      }
+
+      .buttons {
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Yaqeen-e-Islam</div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="quran.html.html">Quran</a></li>
+      <li><a href="hadees.html">Hadith</a></li>
+      <li><a href="pillars.html">Pillars</a></li>
+      <li><a href="history.html">History</a></li>
+      <li><a href="artical.html">Articles</a></li>
+    </ul>
+
+    <div class="buttons">
+     <a href="login.html"><button>Login</button></a>
+     <a href="signup.html"><button>Signup</button></a>
+      <button class="profile-btn">Profile</button>
+    </div>
+  </nav>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('.nav-links').classList.toggle('show');
+      document.querySelector('.buttons').classList.toggle('show');
+    }
+  </script>
+
+</body>
+</html>
+
+
+
+
+<!-- Hero Section -->
+<section class="hero-section" id="hero">
+  <div class="hero-overlay"></div>
+  
+  <div class="hero-container">
+    <h1 class="hero-heading">🌙 Journey into Eternal Wisdom</h1>
+    <p class="hero-subtitle">
+      Step into a world where faith meets knowledge — a sanctuary of authentic Islamic resources,
+      guiding hearts and minds towards light, purpose, and peace.
+    </p>
+
+    <p class="hero-description">
+      From the timeless guidance of the Holy Quran to the pure Sunnah of our beloved Prophet ﷺ, 
+      explore curated teachings, inspirational stories, and scholarly insights that empower your spiritual journey. 
+      Whether you are seeking daily duas, understanding the pillars of Islam, or diving deep into Islamic history — 
+      this is your gateway to truth and wisdom.
+    </p>
+
+    <div class="hero-features">
+      <div class="feature-card">
+        📚 <strong>Islamic Teachings</strong>
+        <p>Learn the principles of Islam with authentic resources.</p>
+      </div>
+      <div class="feature-card">
+        📖 <strong>Quranic Insights</strong>
+        <p>Read, listen, and reflect on the Holy Quran with tafsir.</p>
+      </div>
+      <div class="feature-card">
+        🕌 <strong>Faith & Practice</strong>
+        <p>Deepen your connection with Allah through guided practices.</p>
+      </div>
+    </div>
+
+    <div class="hero-buttons">
+      <a href="#explore" class="btn-primary">Begin Your Journey</a>
+      <a href="#quran" class="btn-secondary">Explore Quran</a>
+    </div>
+
+    <!-- Scroll Down Button -->
+    <a href="#about" class="scroll-down">
+      ⬇
+    </a>
+  </div>
+</section>
+
+
+
+
+
+
+<!-- About Islam Section -->
+<section id="about" class="about-section">
+  <div class="about-container">
+    <h2 class="about-heading">🌙 The Essence of Islam</h2>
+    <blockquote class="about-quote">
+      "Indeed, this religion of yours is one religion, and I am your Lord, so worship Me."
+      <em> — Surah Al-Anbiya 21:92</em>
+    </blockquote>
+
+    <p class="about-intro">
+      Islam is a complete way of life — guiding the heart, mind, and soul towards peace, justice, and truth.
+      It nurtures discipline, compassion, and purpose for over 1.8 billion believers around the globe.
+    </p>
+
+    <div class="about-grid">
+      <div class="about-card">
+        ☪️ <h3>Belief in One God</h3>
+        <p>Tawheed — the absolute Oneness of Allah, the Most Merciful and All-Powerful.</p>
+      </div>
+      <div class="about-card">
+        📖 <h3>The Holy Quran</h3>
+        <p>The final revelation — timeless guidance for spiritual and moral living.</p>
+      </div>
+      <div class="about-card">
+        🧕 <h3>Prophet Muhammad ﷺ</h3>
+        <p>The last Messenger — a perfect example of mercy, justice, and noble character.</p>
+      </div>
+      <div class="about-card">
+        🕌 <h3>Purposeful Worship</h3>
+        <p>Prayer, fasting, and charity — acts that connect believers with Allah.</p>
+      </div>
+    </div>
+
+    <div class="about-btn-wrapper">
+      <a href="about.html" class="about-btn">📜 Learn More</a>
+    </div>
+  </div>
+</section>
+<!-- Quran Section -->
+<section id="quran-section">
+  <div class="quran-container">
+    <h2 class="quran-title">📖 The Noble Quran</h2>
+    <blockquote class="quran-quote">
+      "Indeed, this Qur'an guides to that which is most suitable and gives good tidings to the believers." 
+      — <em>Surah Al-Isra 17:9</em>
+    </blockquote>
+
+    <p class="quran-intro">
+      The Quran is the eternal word of Allah, revealed to Prophet Muhammad ﷺ as a complete guidance for humanity. 
+      It contains answers to life's deepest questions, laws for justice, principles of morality, and words that heal the heart.
+      Every verse is a sign, a miracle, and a call to reflection.
+    </p>
+
+    <div class="quran-grid">
+      <a class="quran-card" href="https://quran.com/1" target="_blank">
+        📖 <strong>Surah Al-Fatiha</strong>
+        <p>The Opening chapter — a universal prayer for mercy and direction.</p>
+      </a>
+      <a class="quran-card" href="https://quran.com/2" target="_blank">
+        🕋 <strong>Surah Al-Baqarah</strong>
+        <p>The longest Surah — guidance for believers in law, ethics, and belief.</p>
+      </a>
+      <a class="quran-card" href="https://quran.com/3" target="_blank">
+        🌿 <strong>Surah Al-Imran</strong>
+        <p>Stresses unity, divine will, and historical lessons from past nations.</p>
+      </a>
+      <a class="quran-card" href="https://quran.com/4" target="_blank">
+        ⚖️ <strong>Surah An-Nisa</strong>
+        <p>Promotes justice, human dignity, and family/social rights.</p>
+      </a>
+      <a class="quran-card" href="https://quran.com/55" target="_blank">
+        💖 <strong>Surah Ar-Rahman</strong>
+        <p>A poetic reminder of Allah’s endless blessings and mercy.</p>
+      </a>
+      <a class="quran-card" href="https://quran.com/36" target="_blank">
+        🌸 <strong>Surah Yaseen</strong>
+        <p>Known as the heart of the Quran, bringing peace and guidance.</p>
+      </a>
+      <a class="quran-card" href="https://quran.com/18" target="_blank">
+        🏞 <strong>Surah Al-Kahf</strong>
+        <p>Stories of faith, patience, and divine protection from trials.</p>
+      </a>
+      <a class="quran-card" href="https://quran.com/112" target="_blank">
+        ☪️ <strong>Surah Al-Ikhlas</strong>
+        <p>A short but powerful declaration of Allah’s Oneness.</p>
+      </a>
+    </div>
+
+    <p class="quran-intro">
+      Studying the Quran is more than reading words; it’s about understanding their meanings, 
+      applying them in life, and sharing the message of truth. 
+      Let its verses be your light, and its wisdom your guide.
+    </p>
+
+    <div class="quran-btn-wrapper">
+      <a href="quran.html" target="_blank" class="quran-btn">📜 Read Full Quran</a>
+    </div>
+  </div>
+</section>
+
+<section id="hadith-section">
+  <div class="hadith-container">
+    <h2 class="hadith-title">Hadith of the Day</h2>
+
+    <blockquote class="hadith-quote">
+      "The best among you are those who learn the Quran and teach it." — <em>Sahih al-Bukhari</em>
+    </blockquote>
+
+    <p class="hadith-intro">
+      Explore thousands of authentic Hadiths from renowned collections such as Sahih Bukhari, Sahih Muslim, Sunan Abu Dawood, and more. Organized by topics like faith, character, worship, and daily life guidance.
+    </p>
+
+    <div class="hadith-grid">
+      <div class="hadith-card">
+        <span class="hadith-icon">📘</span>
+        <strong>Sahih Bukhari</strong>
+        <p>One of the most authentic Hadith collections. Covers belief, prayer, fasting &amp; more.</p>
+      </div>
+      <div class="hadith-card">
+        <span class="hadith-icon">📗</span>
+        <strong>Sahih Muslim</strong>
+        <p>Widely trusted for accurate narration. Contains powerful lessons and rulings.</p>
+      </div>
+      <div class="hadith-card">
+        <span class="hadith-icon">📙</span>
+        <strong>Sunan Abu Dawood</strong>
+        <p>Focused on practical aspects of Islamic life including ethics and family matters.</p>
+      </div>
+      <div class="hadith-card">
+        <span class="hadith-icon">📕</span>
+        <strong>Jami` at-Tirmidhi</strong>
+        <p>Contains many prophetic traditions with detailed classifications.</p>
+      </div>
+      <div class="hadith-card">
+        <span class="hadith-icon">📔</span>
+        <strong>Sunan An-Nasa'i</strong>
+        <p>Emphasizes rulings and practices of the Prophet ﷺ with authenticity.</p>
+      </div>
+      <div class="hadith-card">
+        <span class="hadith-icon">📓</span>
+        <strong>Sunan Ibn Majah</strong>
+        <p>Widely used hadith collection with many legal and ethical teachings.</p>
+      </div>
+    </div>
+
+    <div class="hadith-btn-wrapper">
+      <a href="hadees.html" target="_blank" class="hadith-btn">Visit Hadith Collection</a>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="asmaulhusna" class="section">
+  <div class="asma-container">
+    <h2 class="asma-title">Asma’ul Husna — The Beautiful Names of Allah</h2>
+
+    <blockquote class="asma-quote">
+      "And to Allah belong the best names, so invoke Him by them." — <em>Surah Al-A'raf 7:180</em>
+    </blockquote>
+
+    <p class="asma-intro">
+      Understanding the names of Allah increases our love, trust, and connection with Him. Each name reflects His perfection and mercy.
+    </p>
+
+    <div class="asma-grid">
+  <div class="name-card">
+    💖 <strong>Ar-Rahman</strong>
+    <p>The Most Compassionate</p>
+  </div>
+  <div class="name-card">
+    💎 <strong>Al-Hakeem</strong>
+    <p>The All-Wise</p>
+  </div>
+  <div class="name-card">
+    🛡️ <strong>Al-Muhaymin</strong>
+    <p>The Guardian</p>
+  </div>
+  <div class="name-card">
+    🕊️ <strong>As-Salaam</strong>
+    <p>The Source of Peace</p>
+  </div>
+  <div class="name-card">
+    🌟 <strong>Al-Majid</strong>
+    <p>The Glorious</p>
+  </div>
+  <div class="name-card">
+    🌙 <strong>Al-Quddus</strong>
+    <p>The Pure One</p>
+  </div>
+
+  <!-- Additional 6 cards -->
+  <div class="name-card">
+    🔥 <strong>Al-Jabbar</strong>
+    <p>The Compeller</p>
+  </div>
+  <div class="name-card">
+    💡 <strong>Al-Hakim</strong>
+    <p>The All-Wise</p>
+  </div>
+  <div class="name-card">
+    🌊 <strong>Al-Basir</strong>
+    <p>The All-Seeing</p>
+  </div>
+  <div class="name-card">
+    🛡️ <strong>Al-Qawiyy</strong>
+    <p>The All-Strong</p>
+  </div>
+  <div class="name-card">
+    🎯 <strong>Al-Mateen</strong>
+    <p>The Firm One</p>
+  </div>
+  <div class="name-card">
+    🌞 <strong>An-Nur</strong>
+    <p>The Light</p>
+  </div>
+</div>
+
+    <div class="asma-button-wrapper">
+      <a href="names.html" class="btn asma-btn" target="_blank">View All 99 Names</a>
+    </div>
+  </div>
+</section>
+
+
+
+
+ <section id="pillars" class="section alt">
+  <div class="pillars-container">
+    <h2 class="pillars-title">Five Pillars of Islam</h2>
+
+    <blockquote class="pillars-quote">
+      "Islam is built on five [pillars]..." — <em>Hadith in Sahih Bukhari & Muslim</em>
+    </blockquote>
+
+    <p class="pillars-intro">
+      The Five Pillars represent the foundation of a Muslim's faith and practice — spiritual acts of worship that build character, discipline, and devotion.
+    </p>
+
+    <div class="pillars-grid">
+      <a class="pillar-card" href="https://yaqeeninstitute.org/read/paper/the-first-pillar-shahadah" target="_blank" rel="noopener">
+        🕋 <strong>Shahadah</strong>
+        <p>Declaration of faith — bearing witness that there is no god but Allah and Muhammad ﷺ is His Messenger.</p>
+      </a>
+
+      <a class="pillar-card" href="https://yaqeeninstitute.org/read/paper/the-power-of-prayer" target="_blank" rel="noopener">
+        🕌 <strong>Salah</strong>
+        <p>Daily prayers that connect the believer with Allah and purify the soul.</p>
+      </a>
+
+      <a class="pillar-card" href="https://yaqeeninstitute.org/read/paper/the-spiritual-power-of-charity" target="_blank" rel="noopener">
+        💰 <strong>Zakat</strong>
+        <p>Charity given to the poor and needy to purify one's wealth and heart.</p>
+      </a>
+
+      <a class="pillar-card" href="https://yaqeeninstitute.org/read/paper/fasting-a-spiritual-and-social-experience" target="_blank" rel="noopener">
+        🌙 <strong>Sawm</strong>
+        <p>Fasting during Ramadan — building discipline, empathy, and God-consciousness.</p>
+      </a>
+
+      <a class="pillar-card" href="https://yaqeeninstitute.org/read/paper/hajj-the-spiritual-journey-of-a-lifetime" target="_blank" rel="noopener">
+        🕋 <strong>Hajj</strong>
+        <p>The pilgrimage to Makkah — a once-in-a-lifetime obligation for those able.</p>
+      </a>
+    </div>
+
+    <div class="read-more-wrapper">
+      <a href="pillars.html" class="read-more-btn">Read More</a>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+ <section id="history" class="section">
+  <div class="history-container">
+    <h2 class="history-title">Islamic History</h2>
+
+    <blockquote class="history-quote">
+      "Discover key milestones in Islamic history—from the life of the Prophet ﷺ to the intellectual legacy of early Muslims and beyond."
+    </blockquote>
+
+    <p class="history-intro">
+      Journey through the inspiring chapters of Islamic civilization — highlighting major events, scholars, and cultural contributions that shaped the Muslim world.
+    </p>
+
+    <div class="history-grid">
+      <a class="history-card" href="https://www.islamicity.org/8636/hijra-start-of-islamic-history/" target="_blank">
+        🕋 <strong>The Hijrah & Rise of Ummah</strong>
+        <p>The migration to Madinah that marks the beginning of Islamic community and leadership.</p>
+      </a>
+
+      <a class="history-card" href="https://www.islamicity.org/16824/importance-of-true-islamic-history/" target="_blank">
+        📖 <strong>Rise & Decline of Muslim Civilizations</strong>
+        <p>Reflection on how Islamic governance and knowledge flourished across ages.</p>
+      </a>
+
+      <a class="history-card" href="https://www.islamicity.org/5898/islam-and-islamic-history-and-the-middle-east/" target="_blank">
+        🌍 <strong>Islam & the Middle East Influence</strong>
+        <p>The foundational impact of Islam in shaping society and civilization.</p>
+      </a>
+
+      <a class="history-card" href="https://en.wikipedia.org/wiki/Islamic_Golden_Age" target="_blank">
+        🏛️ <strong>Contributions to Science & Philosophy</strong>
+        <p>Muslim scholars preserved and expanded knowledge in medicine, astronomy, mathematics, and philosophy.</p>
+      </a>
+
+      <a class="history-card" href="https://en.wikipedia.org/wiki/Ottoman_Empire" target="_blank">
+        🕌 <strong>The Ottoman Empire</strong>
+        <p>One of the longest-lasting empires, balancing tradition and modernity, and influencing global history.</p>
+      </a>
+
+      <a class="history-card" href="https://en.wikipedia.org/wiki/Modern_Islamic_world" target="_blank">
+        🌟 <strong>The Modern Islamic World</strong>
+        <p>Continuing evolution of Muslim societies addressing faith, identity, and global challenges in the 21st century.</p>
+      </a>
+    </div>
+
+    <div class="read-more-wrapper">
+      <a href="history.html" class="btn read-more">Read More</a>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- Islamic Heroes Section -->
+<section id="heroes" class="section alt">
+  <div class="heroes-container">
+    <h2 class="heroes-title">Great Islamic Heroes</h2>
+    <p class="heroes-intro">
+      These heroic figures dedicated their lives to defending the truth, preserving knowledge, and guiding the Muslim Ummah with unwavering faith and courage. Their contributions shaped Islamic civilization in diverse fields — from spiritual leadership to jurisprudence, military strategy, and social reform.
+    </p>
+
+    <div class="heroes-grid">
+      <a class="hero-card" href="https://www.islamicity.org/3490/what-do-they-say-about-prophet-muhammad/" target="_blank">
+        🕌 <strong>Prophet Muhammad ﷺ</strong>
+        <p>The seal of Prophethood—an unmatched example of character, mercy, guidance, and moral leadership. Trusted insights into his life and mission inspire millions worldwide.</p>
+      </a>
+
+      <a class="hero-card" href="https://www.islamicity.org/80744/khalid-ibn-al-walid-profile-of-a-warrior/" target="_blank">
+        🛡️ <strong>Khalid ibn al-Walid</strong>
+        <p>Known as "The Sword of Allah" for his undefeated military campaigns and tactical brilliance — a pivotal figure in early Islamic expansion and military history.</p>
+      </a>
+
+      <a class="hero-card" href="https://www.islamicity.org/5898/islam-and-islamic-history-and-the-middle-east/" target="_blank">
+        📜 <strong>Imam Abu Hanifa</strong>
+        <p>A pioneer of Islamic jurisprudence — the founder of the Hanafi school of thought. His deep wisdom and scholarly legacy continue to influence millions of Muslims globally.</p>
+      </a>
+
+      <a class="hero-card" href="https://www.islamicity.org/16824/importance-of-true-islamic-history/" target="_blank">
+        ⚖️ <strong>Salahuddin Ayyubi</strong>
+        <p>Heroic liberator of Jerusalem—celebrated for his justice, humility, and leadership during the Crusades. A symbol of chivalry and righteous governance.</p>
+      </a>
+
+      <a class="hero-card" href="https://en.wikipedia.org/wiki/Ibn_Khaldun" target="_blank">
+        📚 <strong>Ibn Khaldun</strong>
+        <p>Renowned historian and philosopher — his groundbreaking works on sociology and history laid foundations for modern social sciences.</p>
+      </a>
+
+      <a class="hero-card" href="https://en.wikipedia.org/wiki/Rumi" target="_blank">
+        🌹 <strong>Jalal ad-Din Rumi</strong>
+        <p>Famous Sufi mystic and poet — his spiritual poetry continues to inspire seekers of love, peace, and divine connection worldwide.</p>
+      </a>
+    </div>
+
+    <div class="read-more-wrapper">
+      <a href="heroes.html" class="btn read-more">Learn More</a>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Articles Section -->
+<section id="articles" class="section">
+  <div class="articles-container">
+    <h2 class="section-title">Recent Articles</h2>
+
+    <blockquote class="section-quote">
+      "Allah raises those who believe among you and those who have been given knowledge." — <em>Surah Al-Mujadila 58:11</em>
+    </blockquote>
+
+    <p class="section-intro">
+      Dive deep into authentic Islamic knowledge through articles covering faith, worship, personal growth, and the exemplary life of Prophet Muhammad ﷺ. These writings inspire reflection and strengthen your spiritual connection.
+    </p>
+
+    <div class="articles-grid">
+      <a class="article-card" href="https://yaqeeninstitute.org/read/paper/in-pursuit-of-conviction-i-faith-certainty" target="_blank" rel="noopener">
+        📘 <strong>Understanding Tawheed</strong>
+        <p>Tawheed is the foundation of Islamic belief, emphasizing the oneness of Allah — a spiritual, moral, and intellectual guide for a balanced life.</p>
+      </a>
+
+      <a class="article-card" href="https://yaqeeninstitute.org/read/paper/establishing-prayer-as-a-pillar-of-faith" target="_blank" rel="noopener">
+        🕌 <strong>Importance of Salah</strong>
+        <p>Salah is the daily connection to Allah that purifies the soul, disciplines the mind, and strengthens faith in every moment of life.</p>
+      </a>
+
+      <a class="article-card" href="https://yaqeeninstitute.org/read/paper/the-character-of-the-prophet" target="_blank" rel="noopener">
+        🌟 <strong>Prophet's Character ﷺ</strong>
+        <p>Study the noble traits of Prophet Muhammad ﷺ — his mercy, honesty, patience, and leadership that guide millions worldwide.</p>
+      </a>
+
+      <a class="article-card" href="https://yaqeeninstitute.org/read/paper/the-role-of-islamic-ethics" target="_blank" rel="noopener">
+        💫 <strong>Islamic Ethics & Morality</strong>
+        <p>Explore the moral framework Islam provides for justice, compassion, humility, and respect in daily life and society.</p>
+      </a>
+
+      <a class="article-card" href="https://yaqeeninstitute.org/read/paper/spiritual-growth-through-sunnah" target="_blank" rel="noopener">
+        🌿 <strong>Spiritual Growth through Sunnah</strong>
+        <p>Embrace the practices of the Prophet ﷺ to nurture your heart, develop inner peace, and achieve closeness to Allah.</p>
+      </a>
+
+      <a class="article-card" href="https://yaqeeninstitute.org/read/paper/islamic-perspective-on-personal-development" target="_blank" rel="noopener">
+        📈 <strong>Islamic Perspective on Personal Development</strong>
+        <p>Learn how Islam encourages self-improvement, discipline, and positive habits for a purposeful life.</p>
+      </a>
+    </div>
+
+    <div class="read-more-wrapper">
+      <a href="articles.html" class="btn read-more">Read More Articles</a>
+    </div>
+  </div>
+</section>
+
+<!-- Ask a Scholar (Fatwa) Section -->
+<section id="fatwa" class="section alt">
+  <div class="fatwa-container">
+    <h2 class="section-title">Ask a Scholar</h2>
+    <p class="section-intro" style="max-width: 750px; margin: 0 auto 35px;">
+      Have a question about Islam? Submit your query and receive guidance from trusted scholars who are dedicated to providing authentic and insightful answers rooted in the Quran and Sunnah. 
+      Whether you want to understand fiqh rulings, daily worship, Islamic ethics, or personal challenges, our scholars are here to support your spiritual journey with wisdom and clarity.
+    </p>
+
+    <form class="fatwa-form" autocomplete="off">
+      <input type="text" placeholder="Your Full Name" required>
+      <input type="email" placeholder="Your Email Address" required>
+      <textarea placeholder="Type your question here..." rows="6" required></textarea>
+      <button type="submit" class="btn cta">Submit Question</button>
+    </form>
+
+    <p class="fatwa-note" style="max-width: 700px; margin: 30px auto 0; font-size: 0.9rem; color: #ccc; font-style: italic;">
+      All questions are handled with strict confidentiality and answered by qualified Islamic scholars. Please be patient, as responses may take a few days.
+    </p>
+  </div>
+</section>
+
+
+
+<!-- Footer Section -->
+<footer id="footer" class="section alt footer-section">
+  <h2>Stay Connected</h2>
+
+  <p class="footer-intro">
+  Join us in spreading authentic Islamic knowledge and values. Stay updated with the latest content and insights.
+</p>
+
+
+  <div class="footer-links">
+    <a href="https://facebook.com" target="_blank" aria-label="Facebook">📘 Facebook</a>
+    <a href="https://instagram.com" target="_blank" aria-label="Instagram">📷 Instagram</a>
+    <a href="https://youtube.com" target="_blank" aria-label="YouTube">▶️ YouTube</a>
+    <a href="mailto:islamicportal@example.com" aria-label="Email">✉️ Contact Us</a>
+  </div>
+
+  <p class="footer-copy">&copy; 2025 Islamic Knowledge Portal. All rights reserved.</p>
+</footer>
+
+
+
+  <!-- Footer -->
+<footer>
+  <div class="footer-container">
+
+    <div class="footer-about">
+      <h3>About Islamic Knowledge Portal</h3>
+      <p>
+        Your trusted source for authentic Islamic teachings, Quranic insights, Hadith collections, and scholarly articles.
+        We strive to spread knowledge with sincerity and clarity, empowering Muslims worldwide in their faith journey.
+      </p>
+    </div>
+
+    <div class="footer-quick-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">🏠 Home</a></li>
+        <li><a href="quran.html">📖 Quran</a></li>
+        <li><a href="hadees.html">📚 Hadith</a></li>
+        <li><a href="pillars.html">🕋 Pillars of Islam</a></li>
+        <li><a href="articles.html">📝 Articles</a></li>
+        <li><a href="contact.html">📩 Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Contact Us</h3>
+      <p>Email: <a href="mailto:info@islamicknowledgeportal.com">info@islamicknowledgeportal.com</a></p>
+      <p>Phone: +92 300 1234567</p>
+      <p>Address: 123 Islamic Way, Karachi, Pakistan</p>
+
+      <div class="social-links">
+        <a href="#" aria-label="Facebook">Facebook</a> |
+        <a href="#" aria-label="Instagram">Instagram</a> |
+        <a href="#" aria-label="YouTube">YouTube</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Islamic Knowledge Portal. All rights reserved.</p>
+  </div>
+</footer>

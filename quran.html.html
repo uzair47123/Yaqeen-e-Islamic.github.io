@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Holy Quran Surahs</title>
+  <style>
+    /* Fixed Background Container */
+    #bg-fixed {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: url('https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0') center/cover no-repeat;
+      z-index: -2;
+    }
+    #bg-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.65);
+      z-index: -1;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #c7deb8; /* soft light green for better visibility */
+      min-height: 100vh;
+      background: transparent;
+      padding: 60px 15px;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: #ffd933; /* warm yellow */
+      margin-bottom: 30px;
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    .search-container {
+      margin-bottom: 30px;
+    }
+
+    .search-container input {
+      width: 90%;
+      max-width: 400px;
+      padding: 12px 16px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: 2px solid #0aa;
+      outline: none;
+      transition: border-color 0.3s ease;
+    }
+
+    .search-container input:focus {
+      border-color: #ffd933;
+      box-shadow: 0 0 8px #ffd933;
+    }
+
+    .surah-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px;
+    }
+
+    .surah-grid a {
+      display: block;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 10px;
+      padding: 14px 10px;
+      font-weight: 600;
+      color: #c7deb8; /* same as body text */
+      text-decoration: none;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+      opacity: 0;
+      animation: fadeInUp 0.6s ease forwards;
+    }
+
+    .surah-grid a:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 0 15px rgba(255, 217, 51, 0.7);
+      color: #fff;
+      background: rgba(255, 217, 51, 0.15);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .back-home-wrapper {
+      margin-top: 50px;
+    }
+
+    .back-home-btn {
+      background: linear-gradient(to right, #16845b, #0f4c4c);
+      color: white;
+      padding: 14px 32px;
+      font-size: 17px;
+      font-weight: bold;
+      border-radius: 8px;
+      text-decoration: none;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+      transition: all 0.3s ease;
+      display: inline-block;
+    }
+
+    .back-home-btn:hover {
+      background: linear-gradient(to right, #0f4c4c, #16845b);
+      transform: translateY(-2px) scale(1.05);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Fixed Background -->
+  <div id="bg-fixed"></div>
+  <div id="bg-overlay"></div>
+
+  <section>
+    <h2>All Surahs of the Holy Quran</h2>
+
+    <div class="search-container">
+      <input type="text" id="search" placeholder="Search Surah by name or number..." onkeyup="filterSurahs()" />
+    </div>
+
+    <div class="surah-grid" id="surahGrid">
+      <!-- Surah links same as before (you can add all 114 here) -->
+      <div class="surah-grid" id="surahGrid">
+  <a href="https://quran.com/1" target="_blank" data-name="al-fatiha">1. Al-Fatiha</a>
+  <a href="https://quran.com/2" target="_blank" data-name="al-baqarah">2. Al-Baqarah</a>
+  <a href="https://quran.com/3" target="_blank" data-name="aal-e-imran">3. Aal-E-Imran</a>
+  <a href="https://quran.com/4" target="_blank" data-name="an-nisa">4. An-Nisa</a>
+  <a href="https://quran.com/5" target="_blank" data-name="al-ma'idah">5. Al-Ma'idah</a>
+  <a href="https://quran.com/6" target="_blank" data-name="al-an'am">6. Al-An'am</a>
+  <a href="https://quran.com/7" target="_blank" data-name="al-a'raf">7. Al-A'raf</a>
+  <a href="https://quran.com/8" target="_blank" data-name="al-anfal">8. Al-Anfal</a>
+  <a href="https://quran.com/9" target="_blank" data-name="at-tawbah">9. At-Tawbah</a>
+  <a href="https://quran.com/10" target="_blank" data-name="yunus">10. Yunus</a>
+  <a href="https://quran.com/11" target="_blank" data-name="hud">11. Hud</a>
+  <a href="https://quran.com/12" target="_blank" data-name="yusuf">12. Yusuf</a>
+  <a href="https://quran.com/13" target="_blank" data-name="ar-ra'd">13. Ar-Ra'd</a>
+  <a href="https://quran.com/14" target="_blank" data-name="ibrahim">14. Ibrahim</a>
+  <a href="https://quran.com/15" target="_blank" data-name="al-hijr">15. Al-Hijr</a>
+  <a href="https://quran.com/16" target="_blank" data-name="an-nahl">16. An-Nahl</a>
+  <a href="https://quran.com/17" target="_blank" data-name="al-isra">17. Al-Isra</a>
+  <a href="https://quran.com/18" target="_blank" data-name="al-kahf">18. Al-Kahf</a>
+  <a href="https://quran.com/19" target="_blank" data-name="maryam">19. Maryam</a>
+  <a href="https://quran.com/20" target="_blank" data-name="ta-ha">20. Ta-Ha</a>
+  <a href="https://quran.com/21" target="_blank" data-name="al-anbiya">21. Al-Anbiya</a>
+  <a href="https://quran.com/22" target="_blank" data-name="al-hajj">22. Al-Hajj</a>
+  <a href="https://quran.com/23" target="_blank" data-name="al-mu'minun">23. Al-Mu’minun</a>
+  <a href="https://quran.com/24" target="_blank" data-name="an-nur">24. An-Nur</a>
+  <a href="https://quran.com/25" target="_blank" data-name="al-furqan">25. Al-Furqan</a>
+  <a href="https://quran.com/26" target="_blank" data-name="ash-shu'ara">26. Ash-Shu’ara</a>
+  <a href="https://quran.com/27" target="_blank" data-name="an-naml">27. An-Naml</a>
+  <a href="https://quran.com/28" target="_blank" data-name="al-qasas">28. Al-Qasas</a>
+  <a href="https://quran.com/29" target="_blank" data-name="al-ankabut">29. Al-Ankabut</a>
+  <a href="https://quran.com/30" target="_blank" data-name="ar-rum">30. Ar-Rum</a>
+  <a href="https://quran.com/31" target="_blank" data-name="luqman">31. Luqman</a>
+  <a href="https://quran.com/32" target="_blank" data-name="as-sajda">32. As-Sajda</a>
+  <a href="https://quran.com/33" target="_blank" data-name="al-ahzab">33. Al-Ahzab</a>
+  <a href="https://quran.com/34" target="_blank" data-name="saba">34. Saba</a>
+  <a href="https://quran.com/35" target="_blank" data-name="fatir">35. Fatir</a>
+  <a href="https://quran.com/36" target="_blank" data-name="ya-sin">36. Ya-Sin</a>
+  <a href="https://quran.com/37" target="_blank" data-name="as-saffat">37. As-Saffat</a>
+  <a href="https://quran.com/38" target="_blank" data-name="sad">38. Sad</a>
+  <a href="https://quran.com/39" target="_blank" data-name="az-zumar">39. Az-Zumar</a>
+  <a href="https://quran.com/40" target="_blank" data-name="ghafir">40. Ghafir</a>
+  <a href="https://quran.com/41" target="_blank" data-name="fussilat">41. Fussilat</a>
+  <a href="https://quran.com/42" target="_blank" data-name="ash-shura">42. Ash-Shura</a>
+  <a href="https://quran.com/43" target="_blank" data-name="az-zukhruf">43. Az-Zukhruf</a>
+  <a href="https://quran.com/44" target="_blank" data-name="ad-dukhan">44. Ad-Dukhan</a>
+  <a href="https://quran.com/45" target="_blank" data-name="al-jathiya">45. Al-Jathiya</a>
+  <a href="https://quran.com/46" target="_blank" data-name="al-ahqaf">46. Al-Ahqaf</a>
+  <a href="https://quran.com/47" target="_blank" data-name="muhammad">47. Muhammad</a>
+  <a href="https://quran.com/48" target="_blank" data-name="al-fath">48. Al-Fath</a>
+  <a href="https://quran.com/49" target="_blank" data-name="al-hujurat">49. Al-Hujurat</a>
+  <a href="https://quran.com/50" target="_blank" data-name="qaf">50. Qaf</a>
+  <a href="https://quran.com/51" target="_blank" data-name="adh-dhariyat">51. Adh-Dhariyat</a>
+  <a href="https://quran.com/52" target="_blank" data-name="at-tur">52. At-Tur</a>
+  <a href="https://quran.com/53" target="_blank" data-name="an-najm">53. An-Najm</a>
+  <a href="https://quran.com/54" target="_blank" data-name="al-qamar">54. Al-Qamar</a>
+  <a href="https://quran.com/55" target="_blank" data-name="ar-rahman">55. Ar-Rahman</a>
+  <a href="https://quran.com/56" target="_blank" data-name="al-waqi'a">56. Al-Waqi’a</a>
+  <a href="https://quran.com/57" target="_blank" data-name="al-hadid">57. Al-Hadid</a>
+  <a href="https://quran.com/58" target="_blank" data-name="al-mujadila">58. Al-Mujadila</a>
+  <a href="https://quran.com/59" target="_blank" data-name="al-hashr">59. Al-Hashr</a>
+  <a href="https://quran.com/60" target="_blank" data-name="al-mumtahina">60. Al-Mumtahina</a>
+  <a href="https://quran.com/61" target="_blank" data-name="as-saff">61. As-Saff</a>
+  <a href="https://quran.com/62" target="_blank" data-name="al-jumu'a">62. Al-Jumu’a</a>
+  <a href="https://quran.com/63" target="_blank" data-name="al-munafiqun">63. Al-Munafiqun</a>
+  <a href="https://quran.com/64" target="_blank" data-name="at-taghabun">64. At-Taghabun</a>
+  <a href="https://quran.com/65" target="_blank" data-name="at-talaq">65. At-Talaq</a>
+  <a href="https://quran.com/66" target="_blank" data-name="at-tahrim">66. At-Tahrim</a>
+  <a href="https://quran.com/67" target="_blank" data-name="al-mulk">67. Al-Mulk</a>
+  <a href="https://quran.com/68" target="_blank" data-name="al-qalam">68. Al-Qalam</a>
+  <a href="https://quran.com/69" target="_blank" data-name="al-haqqa">69. Al-Haqqa</a>
+  <a href="https://quran.com/70" target="_blank" data-name="al-ma'arij">70. Al-Ma’arij</a>
+  <a href="https://quran.com/71" target="_blank" data-name="nuh">71. Nuh</a>
+  <a href="https://quran.com/72" target="_blank" data-name="al-jinn">72. Al-Jinn</a>
+  <a href="https://quran.com/73" target="_blank" data-name="al-muzzammil">73. Al-Muzzammil</a>
+  <a href="https://quran.com/74" target="_blank" data-name="al-muddaththir">74. Al-Muddaththir</a>
+  <a href="https://quran.com/75" target="_blank" data-name="al-qiyama">75. Al-Qiyama</a>
+  <a href="https://quran.com/76" target="_blank" data-name="al-insan">76. Al-Insan</a>
+  <a href="https://quran.com/77" target="_blank" data-name="al-mursalat">77. Al-Mursalat</a>
+  <a href="https://quran.com/78" target="_blank" data-name="an-naba">78. An-Naba</a>
+  <a href="https://quran.com/79" target="_blank" data-name="an-nazi'at">79. An-Nazi’at</a>
+  <a href="https://quran.com/80" target="_blank" data-name="abasa">80. Abasa</a>
+  <a href="https://quran.com/81" target="_blank" data-name="at-takwir">81. At-Takwir</a>
+  <a href="https://quran.com/82" target="_blank" data-name="al-infitar">82. Al-Infitar</a>
+  <a href="https://quran.com/83" target="_blank" data-name="al-mutaffifin">83. Al-Mutaffifin</a>
+  <a href="https://quran.com/84" target="_blank" data-name="al-inshiqaq">84. Al-Inshiqaq</a>
+  <a href="https://quran.com/85" target="_blank" data-name="al-buruj">85. Al-Buruj</a>
+  <a href="https://quran.com/86" target="_blank" data-name="at-tariq">86. At-Tariq</a>
+  <a href="https://quran.com/87" target="_blank" data-name="al-a'la">87. Al-A’la</a>
+  <a href="https://quran.com/88" target="_blank" data-name="al-ghashiya">88. Al-Ghashiya</a>
+  <a href="https://quran.com/89" target="_blank" data-name="al-fajr">89. Al-Fajr</a>
+  <a href="https://quran.com/90" target="_blank" data-name="al-balad">90. Al-Balad</a>
+  <a href="https://quran.com/91" target="_blank" data-name="ash-shams">91. Ash-Shams</a>
+  <a href="https://quran.com/92" target="_blank" data-name="al-layl">92. Al-Layl</a>
+  <a href="https://quran.com/93" target="_blank" data-name="ad-duhaa">93. Ad-Duhaa</a>
+  <a href="https://quran.com/94" target="_blank" data-name="ash-sharh">94. Ash-Sharh</a>
+  <a href="https://quran.com/95" target="_blank" data-name="at-tin">95. At-Tin</a>
+  <a href="https://quran.com/96" target="_blank" data-name="al-'alaq">96. Al-‘Alaq</a>
+  <a href="https://quran.com/97" target="_blank" data-name="al-qadr">97. Al-Qadr</a>
+  <a href="https://quran.com/98" target="_blank" data-name="al-bayyina">98. Al-Bayyina</a>
+  <a href="https://quran.com/99" target="_blank" data-name="az-zalzalah">99. Az-Zalzalah</a>
+  <a href="https://quran.com/100" target="_blank" data-name="al-'adiyat">100. Al-‘Adiyat</a>
+  <a href="https://quran.com/101" target="_blank" data-name="al-qaria">101. Al-Qari’a</a>
+  <a href="https://quran.com/102" target="_blank" data-name="at-takathur">102. At-Takathur</a>
+  <a href="https://quran.com/103" target="_blank" data-name="al-'asr">103. Al-‘Asr</a>
+  <a href="https://quran.com/104" target="_blank" data-name="al-humazah">104. Al-Humazah</a>
+  <a href="https://quran.com/105" target="_blank" data-name="al-fil">105. Al-Fil</a>
+  <a href="https://quran.com/106" target="_blank" data-name="quraysh">106. Quraysh</a>
+  <a href="https://quran.com/107" target="_blank" data-name="al-ma'un">107. Al-Ma’un</a>
+  <a href="https://quran.com/108" target="_blank" data-name="al-kawthar">108. Al-Kawthar</a>
+  <a href="https://quran.com/109" target="_blank" data-name="al-kafirun">109. Al-Kafirun</a>
+  <a href="https://quran.com/110" target="_blank" data-name="an-nasr">110. An-Nasr</a>
+  <a href="https://quran.com/111" target="_blank" data-name="al-masad">111. Al-Masad</a>
+  <a href="https://quran.com/112" target="_blank" data-name="al-ikhlas">112. Al-Ikhlas</a>
+  <a href="https://quran.com/113" target="_blank" data-name="al-falaq">113. Al-Falaq</a>
+  <a href="https://quran.com/114" target="_blank" data-name="an-nas">114. An-Nas</a>
+</div>
+
+      <!-- Add the rest as needed -->
+    </div>
+
+    <div class="back-home-wrapper">
+      <a href="#" class="back-home-btn">Back to Home</a>
+    </div>
+  </section>
+
+  <script>
+    const surahButtons = document.querySelectorAll('.surah-grid a');
+
+    window.addEventListener('load', () => {
+      surahButtons.forEach((btn, index) => {
+        btn.style.animationDelay = (0.2 + index * 0.02) + 's';
+      });
+    });
+
+    function filterSurahs() {
+      const input = document.getElementById('search');
+      const filter = input.value.toLowerCase();
+
+      surahButtons.forEach(surah => {
+        const name = surah.getAttribute('data-name').toLowerCase();
+        const number = surah.textContent.trim().split('.')[0];
+        if (name.includes(filter) || number.includes(filter)) {
+          surah.classList.remove('hidden');
+        } else {
+          surah.classList.add('hidden');
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>

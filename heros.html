@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Great Islamic Heroes</title>
+  <style>
+    /* Background fixed with overlay */
+    #bg-fixed {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: url('https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0') center/cover no-repeat;
+      z-index: -2;
+      filter: brightness(0.35);
+    }
+    #bg-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.65);
+      z-index: -1;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #c7deb8;
+      background: transparent;
+      padding: 60px 15px;
+      min-height: 100vh;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      text-align: left;
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    h2 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: #ffd933;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .hero-block {
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 25px 30px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 12px rgba(255, 217, 51, 0.2);
+      color: #e6f0d4;
+      font-weight: 600;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: default;
+      user-select: none;
+    }
+    .hero-block:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(255, 217, 51, 0.5);
+      background: rgba(255, 217, 51, 0.12);
+    }
+    .hero-block h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-size: 1.4rem;
+      color: #ffd933;
+    }
+    .hero-block p {
+      margin: 0;
+      font-size: 1.1rem;
+      color: #d9e5c3;
+      line-height: 1.6;
+      font-weight: 500;
+    }
+
+    .btn-wrapper {
+      text-align: center;
+      margin: 40px 0 0;
+      animation: fadeInUp 1.4s ease forwards;
+    }
+    .btn {
+      background: linear-gradient(to right, #ffd933, #ffb347);
+      color: #3a2a00;
+      padding: 14px 38px;
+      font-size: 17px;
+      font-weight: 700;
+      border: none;
+      border-radius: 10px;
+      text-decoration: none;
+      box-shadow: 0 6px 20px rgba(255, 204, 51, 0.5);
+      transition: all 0.3s ease;
+      display: inline-block;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: linear-gradient(to right, #ffb347, #ffd933);
+      box-shadow: 0 10px 30px rgba(255, 204, 51, 0.9);
+      transform: translateY(-4px) scale(1.05);
+      color: #2c1d00;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 480px) {
+      h2 {
+        font-size: 2rem;
+      }
+      .hero-block h3 {
+        font-size: 1.2rem;
+      }
+      .hero-block p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="bg-fixed"></div>
+  <div id="bg-overlay"></div>
+
+  <section>
+    <h2>Great Islamic Heroes</h2>
+
+    <div class="hero-block">
+      <h3>1. Prophet Muhammad ﷺ</h3>
+      <p>The final Messenger of Allah, whose life and teachings are the foundation of Islam and the best example for all humanity.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>2. Abu Bakr As-Siddiq (RA)</h3>
+      <p>The first Caliph, a close companion of the Prophet ﷺ, known for his unwavering faith, leadership during critical times, and preserving the unity of the Muslim community.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>3. Umar ibn al-Khattab (RA)</h3>
+      <p>The second Caliph, famed for his justice, administrative genius, and expansion of the Islamic empire to include vast territories across the Middle East and North Africa.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>4. Uthman ibn Affan (RA)</h3>
+      <p>The third Caliph, known for compiling the Quran into a single Mushaf to preserve its authenticity, and for his generosity and leadership during a time of rapid expansion.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>5. Ali ibn Abi Talib (RA)</h3>
+      <p>The fourth Caliph, cousin and son-in-law of the Prophet ﷺ, revered for his deep knowledge, bravery, and commitment to justice and righteousness.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>6. Khalid ibn al-Walid (RA)</h3>
+      <p>Known as "The Sword of Allah," an undefeated military commander whose strategic brilliance helped establish the early Islamic state.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>7. Salahuddin Ayyubi</h3>
+      <p>Famed for his leadership during the Crusades, recapturing Jerusalem and embodying justice, mercy, and chivalry in warfare.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>8. Imam Abu Hanifa</h3>
+      <p>Founder of the Hanafi school of Islamic jurisprudence, known for his reasoning and significant contributions to Islamic law.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>9. Imam Malik</h3>
+      <p>Founder of the Maliki school and author of Al-Muwatta, one of the earliest collections of Hadith and Islamic law.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>10. Imam Shafi'i</h3>
+      <p>Founder of the Shafi'i school, recognized for systematizing principles of Islamic jurisprudence and Hadith scholarship.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>11. Imam Ahmad ibn Hanbal</h3>
+      <p>Founder of the Hanbali school, noted for his steadfastness in preserving Hadith and enduring persecution for the truth.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>12. Hasan al-Basri</h3>
+      <p>A leading early Islamic scholar and ascetic, whose teachings on piety and morality influenced many generations.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>13. Tariq ibn Ziyad</h3>
+      <p>Commander who led the Muslim conquest of the Iberian Peninsula, initiating centuries of Islamic presence in Spain.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>14. Ibn Sina (Avicenna)</h3>
+      <p>Renowned philosopher and physician whose medical encyclopedias shaped both Islamic and Western medicine for centuries.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>15. Al-Khwarizmi</h3>
+      <p>Mathematician who introduced algebra and algorithms, laying foundations for modern mathematics and computer science.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>16. Al-Ghazali</h3>
+      <p>Influential theologian, philosopher, and mystic who reconciled Sufism with orthodox Islamic thought.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>17. Ibn Taymiyyah</h3>
+      <p>Prominent scholar known for his reformist views and strong emphasis on returning to the Quran and Sunnah.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>18. Nuruddin Zengi</h3>
+      <p>A powerful ruler who laid the groundwork for the Muslim resistance against Crusaders, inspiring later leaders like Salahuddin.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>19. Imam Bukhari</h3>
+      <p>Compiler of Sahih al-Bukhari, the most authentic and revered collection of Hadith in Islam.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>20. Imam Muslim</h3>
+      <p>Compiler of Sahih Muslim, another crucial and authentic Hadith collection highly respected worldwide.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>21. Zainab bint Ali (RA)</h3>
+      <p>Granddaughter of the Prophet ﷺ, remembered for her strength, eloquence, and resilience during the tragedy of Karbala.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>22. Fatimah al-Fihri</h3>
+      <p>Founder of Al-Qarawiyyin University in Morocco, the world’s oldest existing, continually operating educational institution.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>23. Ibn Kathir</h3>
+      <p>Famous historian and exegete, author of the renowned Tafsir Ibn Kathir, a fundamental Quranic commentary.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>24. Ibn Battuta</h3>
+      <p>Legendary traveler whose extensive journeys across the Islamic world provided priceless insights into medieval Muslim societies.</p>
+    </div>
+
+    <div class="hero-block">
+      <h3>25. Sheikh Abdul Qadir Jilani</h3>
+      <p>Esteemed Sufi saint and founder of the Qadiriyya order, known for his spiritual teachings and widespread influence.</p>
+    </div>
+
+    <!-- Add more heroes as needed, can continue numbering -->
+
+    <div class="btn-wrapper">
+      <a href="index.html" class="btn">← Back to Home</a>
+    </div>
+  </section>
+
+</body>
+</html>
